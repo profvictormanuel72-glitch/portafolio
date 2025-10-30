@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Fotográfico</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">PhotoFolio</div>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#sobre-mi">Sobre Mí</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Capturando Momentos</h1>
+            <p class="hero-subtitle">Fotografía Profesional que Cuenta Historias</p>
+            <a href="#galeria" class="btn-primary">Ver Galería</a>
+        </div>
+    </section>
+
+    <!-- Filtros de Galería -->
+    <section id="galeria" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Mi Galería</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Todas</button>
+                <button class="filter-btn" data-filter="nature">Naturaleza</button>
+                <button class="filter-btn" data-filter="portrait">Retratos</button>
+                <button class="filter-btn" data-filter="urban">Urbano</button>
+                <button class="filter-btn" data-filter="abstract">Abstracto</button>
+            </div>
+
+            <!-- Grid de Fotos -->
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="nature">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800" alt="Montañas">
+                    <div class="overlay">
+                        <h3>Montañas al Amanecer</h3>
+                        <p>Naturaleza</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="portrait">
+                    <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=800" alt="Retrato">
+                    <div class="overlay">
+                        <h3>Retrato Urbano</h3>
+                        <p>Retratos</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="urban">
+                    <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=800" alt="Ciudad">
+                    <div class="overlay">
+                        <h3>Luces de la Ciudad</h3>
+                        <p>Urbano</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="nature">
+                    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800" alt="Bosque">
+                    <div class="overlay">
+                        <h3>Sendero del Bosque</h3>
+                        <p>Naturaleza</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="abstract">
+                    <img src="https://images.unsplash.com/photo-1557672172-298e090bd0f1?w=800" alt="Abstracto">
+                    <div class="overlay">
+                        <h3>Formas y Colores</h3>
+                        <p>Abstracto</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="portrait">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800" alt="Retrato 2">
+                    <div class="overlay">
+                        <h3>Expresión Natural</h3>
+                        <p>Retratos</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="urban">
+                    <img src="https://images.unsplash.com/photo-1514565131-fce0801e5785?w=800" alt="Arquitectura">
+                    <div class="overlay">
+                        <h3>Arquitectura Moderna</h3>
+                        <p>Urbano</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="nature">
+                    <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=800" alt="Mar">
+                    <div class="overlay">
+                        <h3>Atardecer en el Mar</h3>
+                        <p>Naturaleza</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="abstract">
+                    <img src="https://images.unsplash.com/photo-1550859492-d5da9d8e45f3?w=800" alt="Texturas">
+                    <div class="overlay">
+                        <h3>Texturas Urbanas</h3>
+                        <p>Abstracto</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Mí -->
+    <section id="sobre-mi" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=600" alt="Fotógrafo">
+                </div>
+                <div class="about-text">
+                    <h2>Sobre Mí</h2>
+                    <p>Soy un fotógrafo profesional con más de 10 años de experiencia capturando momentos únicos e irrepetibles. Mi pasión es contar historias a través de imágenes que transmitan emociones auténticas.</p>
+                    <p>Especializado en fotografía de naturaleza, retratos y fotografía urbana, mi objetivo es crear imágenes que perduren en el tiempo y toquen el corazón de quienes las observan.</p>
+                    <div class="skills">
+                        <span class="skill-tag">Fotografía de Naturaleza</span>
+                        <span class="skill-tag">Retratos</span>
+                        <span class="skill-tag">Fotografía Urbana</span>
+                        <span class="skill-tag">Edición Digital</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <input type="text" id="nombre" placeholder="Nombre" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="mensaje" rows="5" placeholder="Mensaje" required></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Modal para imagen ampliada -->
+    <div id="modal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modal-img">
+        <div id="caption"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 PhotoFolio. Todos los derechos reservados.</p>
+            <div class="social-links">
+                <a href="#" aria-label="Instagram">Instagram</a>
+                <a href="#" aria-label="Facebook">Facebook</a>
+                <a href="#" aria-label="Twitter">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
